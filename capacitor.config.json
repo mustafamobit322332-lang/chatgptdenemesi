@@ -1,0 +1,8 @@
+{
+  "appId": "com.example.quicknotes",
+  "appName": "Quick Notes",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
