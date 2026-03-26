@@ -1,0 +1,17 @@
+{
+  "name": "quick-notes-pwa-capacitor",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Beginner-friendly notes app that runs on web and Android via Capacitor",
+  "scripts": {
+    "serve": "python3 -m http.server 5173 --directory www",
+    "android:add": "npx cap add android",
+    "android:sync": "npx cap sync android",
+    "android:open": "npx cap open android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.1.1",
+    "@capacitor/cli": "^7.1.1",
+    "@capacitor/core": "^7.1.1"
+  }
+}
